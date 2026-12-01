@@ -1,0 +1,8 @@
+{
+  "apiKey": "AQ.Ab8RN6KmUtQYnr2EbFjCD91wPhC0Llk_M8wNlwsppVP3rD5hTQ",
+  "enabled": true,
+  "minConfidence": 0.7,
+  "model": "gemini-3.5-flash-lite",
+  "requireAi": false,
+  "timeoutSeconds": 30
+}

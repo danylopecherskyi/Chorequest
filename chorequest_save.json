@@ -1,0 +1,367 @@
+{
+  "format": "chorequest",
+  "version": 2,
+  "player": {
+    "nickname": "Danyy",
+    "level": 1,
+    "xp": 25,
+    "completedQuests": 1
+  },
+  "streak": {
+    "current": 0,
+    "hasLastDate": true,
+    "lastDate": "2026-10-28"
+  },
+  "dailyDate": "2026-11-02",
+  "defaultsVersion": 2,
+  "quests": [
+    {
+      "id": "q1",
+      "title": "Прибрати кімнату",
+      "description": "Застели ліжко, прибери речі з підлоги, протрі поверхні.",
+      "xp": 40,
+      "difficulty": "medium",
+      "daily": false,
+      "custom": false,
+      "completedToday": false
+    },
+    {
+      "id": "q2",
+      "title": "Помити посуд",
+      "description": "Раковина порожня, посуд сушиться.",
+      "xp": 25,
+      "difficulty": "easy",
+      "daily": false,
+      "custom": false,
+      "completedToday": false
+    },
+    {
+      "id": "q3",
+      "title": "Вийти на прогулянку",
+      "description": "Мінімум 20 хвилин на вулиці.",
+      "xp": 35,
+      "difficulty": "easy",
+      "daily": false,
+      "custom": false,
+      "completedToday": false
+    },
+    {
+      "id": "q4",
+      "title": "Зробити зарядку",
+      "description": "10+ хвилин розминки / тренування.",
+      "xp": 30,
+      "difficulty": "easy",
+      "daily": false,
+      "custom": false,
+      "completedToday": false
+    },
+    {
+      "id": "q5",
+      "title": "Попрати білизну",
+      "description": "Завантаж пралку або розвішай чисте.",
+      "xp": 35,
+      "difficulty": "medium",
+      "daily": false,
+      "custom": false,
+      "completedToday": false
+    },
+    {
+      "id": "q6",
+      "title": "Винести сміття",
+      "description": "Пакети винесені, нові пакети в відрі.",
+      "xp": 15,
+      "difficulty": "easy",
+      "daily": true,
+      "custom": false,
+      "completedToday": false
+    },
+    {
+      "id": "q7",
+      "title": "Приготувати їжу",
+      "description": "Повноцінна домашня страва, не снек.",
+      "xp": 50,
+      "difficulty": "medium",
+      "daily": false,
+      "custom": false,
+      "completedToday": false
+    },
+    {
+      "id": "q8",
+      "title": "Полити квіти",
+      "description": "Усі домашні рослини политі за потреби.",
+      "xp": 15,
+      "difficulty": "easy",
+      "daily": false,
+      "custom": false,
+      "completedToday": false
+    },
+    {
+      "id": "q9",
+      "title": "Протерти пил",
+      "description": "Полиці / техніка без видимого пилу.",
+      "xp": 30,
+      "difficulty": "medium",
+      "daily": false,
+      "custom": false,
+      "completedToday": false
+    },
+    {
+      "id": "q10",
+      "title": "Генеральне прибирання ванної",
+      "description": "Раковина, унітаз, підлога, дзеркало.",
+      "xp": 70,
+      "difficulty": "hard",
+      "daily": false,
+      "custom": false,
+      "completedToday": false
+    },
+    {
+      "id": "q11",
+      "title": "30 хвилин без телефону",
+      "description": "Таймер. Замість стрічки — реальна справа.",
+      "xp": 40,
+      "difficulty": "medium",
+      "daily": false,
+      "custom": false,
+      "completedToday": false
+    },
+    {
+      "id": "q12",
+      "title": "Розібрати завал на столі",
+      "description": "Робоча поверхня вільна.",
+      "xp": 45,
+      "difficulty": "hard",
+      "daily": false,
+      "custom": false,
+      "completedToday": false
+    },
+    {
+      "id": "custom_1",
+      "title": "Приготувати вечерю",
+      "description": "вечеря має сподобатися сім'ї і бути смачною",
+      "xp": 45,
+      "difficulty": "hard",
+      "daily": false,
+      "custom": true,
+      "completedToday": false
+    },
+    {
+      "id": "q13",
+      "title": "Пропилососити вітальню",
+      "description": "Килим і підлога вітальні без видимого сміття.",
+      "xp": 40,
+      "difficulty": "medium",
+      "daily": false,
+      "custom": false,
+      "completedToday": false
+    },
+    {
+      "id": "q14",
+      "title": "Прибрати у вітальні",
+      "description": "Речі на місцях, диван без крихт.",
+      "xp": 25,
+      "difficulty": "easy",
+      "daily": false,
+      "custom": false,
+      "completedToday": false
+    },
+    {
+      "id": "q15",
+      "title": "Прибрати подвір'я",
+      "description": "Листя і сміття зібрані, доріжка чиста.",
+      "xp": 65,
+      "difficulty": "hard",
+      "daily": true,
+      "custom": false,
+      "completedToday": false
+    },
+    {
+      "id": "q16",
+      "title": "Підмести доріжку у дворі",
+      "description": "Доріжка біля дому чиста.",
+      "xp": 20,
+      "difficulty": "easy",
+      "daily": false,
+      "custom": false,
+      "completedToday": false
+    },
+    {
+      "id": "q17",
+      "title": "Полити город і газон",
+      "description": "Грядки та газон політі.",
+      "xp": 20,
+      "difficulty": "easy",
+      "daily": false,
+      "custom": false,
+      "completedToday": false
+    },
+    {
+      "id": "q18",
+      "title": "Генеральне прибирання вітальні",
+      "description": "Пилосос, пил, вікна, килим — вітальня сяє.",
+      "xp": 150,
+      "difficulty": "epic",
+      "daily": true,
+      "custom": false,
+      "completedToday": false
+    },
+    {
+      "id": "q19",
+      "title": "Великий день у дворі",
+      "description": "Газон, листя, сміття та доріжки — подвір'я бездоганне.",
+      "xp": 160,
+      "difficulty": "epic",
+      "daily": false,
+      "custom": false,
+      "completedToday": false
+    },
+    {
+      "id": "q20",
+      "title": "Генеральне прибирання кухні",
+      "description": "Плита, холодильник, шафи, підлога — кухня блищить.",
+      "xp": 140,
+      "difficulty": "epic",
+      "daily": false,
+      "custom": false,
+      "completedToday": false
+    }
+  ],
+  "stats": {
+    "bestStreak": 1,
+    "roomCounts": {
+      "kitchen": 1
+    },
+    "history": [
+      {
+        "date": "2026-10-28",
+        "questId": "q2",
+        "title": "Помити посуд",
+        "room": "kitchen",
+        "xp": 25,
+        "photo": "photos/q2_20261028_115330.jpeg"
+      }
+    ],
+    "verifications": [
+      {
+        "timestamp": "2026-10-28 11:34:39",
+        "questId": "q2",
+        "title": "Помити посуд",
+        "provider": "gemini:gemini-2.5-flash",
+        "status": "error",
+        "confidencePercent": 0,
+        "explanation": "Модель не знайдена. Перевір поле model у gemini_config.json.",
+        "photo": ""
+      },
+      {
+        "timestamp": "2026-10-28 11:36:48",
+        "questId": "q2",
+        "title": "Помити посуд",
+        "provider": "gemini:gemini-2.5-flash",
+        "status": "error",
+        "confidencePercent": 0,
+        "explanation": "Модель не знайдена. Перевір поле model у gemini_config.json.",
+        "photo": ""
+      },
+      {
+        "timestamp": "2026-10-28 11:39:50",
+        "questId": "q2",
+        "title": "Помити посуд",
+        "provider": "gemini:gemini-3.8-flash",
+        "status": "error",
+        "confidencePercent": 0,
+        "explanation": "Gemini не відповів вчасно. Спробуй ще раз.",
+        "photo": ""
+      },
+      {
+        "timestamp": "2026-10-28 11:40:53",
+        "questId": "q2",
+        "title": "Помити посуд",
+        "provider": "gemini:gemini-3.8-flash",
+        "status": "error",
+        "confidencePercent": 0,
+        "explanation": "Gemini не відповів вчасно. Спробуй ще раз.",
+        "photo": ""
+      },
+      {
+        "timestamp": "2026-10-28 11:42:03",
+        "questId": "q2",
+        "title": "Помити посуд",
+        "provider": "gemini:gemini-3.8-flash",
+        "status": "error",
+        "confidencePercent": 0,
+        "explanation": "Сервер Gemini тимчасово недоступний (HTTP 503). Спробуй пізніше.",
+        "photo": ""
+      },
+      {
+        "timestamp": "2026-10-28 11:42:49",
+        "questId": "q2",
+        "title": "Помити посуд",
+        "provider": "gemini:gemini-3.8-flash",
+        "status": "error",
+        "confidencePercent": 0,
+        "explanation": "Gemini не відповів вчасно. Спробуй ще раз.",
+        "photo": ""
+      },
+      {
+        "timestamp": "2026-10-28 11:44:52",
+        "questId": "q2",
+        "title": "Помити посуд",
+        "provider": "gemini:gemini-3.8-flash",
+        "status": "error",
+        "confidencePercent": 0,
+        "explanation": "Gemini не відповів вчасно. Спробуй ще раз.",
+        "photo": ""
+      },
+      {
+        "timestamp": "2026-10-28 11:47:07",
+        "questId": "q2",
+        "title": "Помити посуд",
+        "provider": "gemini:gemini-3.5-flash-lite",
+        "status": "rejected",
+        "confidencePercent": 95,
+        "explanation": "У раковині лежить брудна тарілка з виделкою, а сама раковина не порожня. Завдання не виконано.",
+        "photo": ""
+      },
+      {
+        "timestamp": "2026-10-28 11:49:42",
+        "questId": "q2",
+        "title": "Помити посуд",
+        "provider": "gemini:gemini-3.5-flash-lite",
+        "status": "rejected",
+        "confidencePercent": 10,
+        "explanation": "На фото зображено порожню раковину у ванній кімнаті, а не кухонну мийку чи вимитий посуд.",
+        "photo": ""
+      },
+      {
+        "timestamp": "2026-10-28 11:52:32",
+        "questId": "q2",
+        "title": "Помити посуд",
+        "provider": "gemini:gemini-3.5-flash-lite",
+        "status": "rejected",
+        "confidencePercent": 10,
+        "explanation": "Це фото є рекламним 3D-рендером кухні, а не реальною фотографією виконання завдання.",
+        "photo": ""
+      },
+      {
+        "timestamp": "2026-10-28 11:53:34",
+        "questId": "q2",
+        "title": "Помити посуд",
+        "provider": "gemini:gemini-3.5-flash-lite",
+        "status": "accepted",
+        "confidencePercent": 100,
+        "explanation": "Раковина повністю порожня, а вимитий посуд акуратно складено на сушарці поруч.",
+        "photo": "photos/q2_20261028_115330.jpeg"
+      }
+    ]
+  },
+  "economy": {
+    "coins": 35,
+    "owned": [],
+    "equipped": {},
+    "daily": {
+      "lastClaimDate": "2026-11-02",
+      "day": 1
+    },
+    "milestonesClaimed": []
+  }
+}
